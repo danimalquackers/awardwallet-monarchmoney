@@ -8,3 +8,6 @@ sync_log.json
 
 # MM session cache
 monarch_session.pickle
+
+# Nix files
+.direnv/
