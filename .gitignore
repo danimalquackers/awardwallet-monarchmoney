@@ -1,0 +1,10 @@
+.env
+
+# point value mappings
+point_values.json
+
+# synchronization state
+sync_log.json
+
+# MM session cache
+monarch_session.pickle
