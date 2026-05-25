@@ -49,6 +49,7 @@ python3 sync_points.py --account-id <YOUR_MONARCH_ACCOUNT_ID> --dry-run
 - `--category-name`: (Optional) The name of the Monarch category for synced transactions. Defaults to "Miscellaneous".
 - `--dry-run`: (Optional) Simulate the process and print results without modifying data.
 - `--session-file`: (Optional) Path to your session file (default: `monarch_session.pickle`).
+- `--point-values`: (Optional) Path to a file containing mapping overrides for accounts to point redemption values (default: `point_values.json`).
 
 ## Security
 
